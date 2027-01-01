@@ -1,5 +1,5 @@
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#FREE_SC4RUSS
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?security=reality&sni=tea-notes.online&fp=edge&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#FREE_SC4RUSS
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#FREE_SC4RUSS
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.77.118.7:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#FREE_SC4RUSS
 vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#FREE_SC4RUSS
 vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.195.56:8448?security=reality&type=tcp&sni=www.loopia.se&flow=xtls-rprx-vision&fp=chrome&pbk=ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI&sid=497b9fa9b6050f45#FREE_SC4RUSS
@@ -9,3 +9,4 @@ vless://06285b43-b428-4512-9e49-715154406d4a@escdn-a1.msemse.ru:443?encryption=n
 vless://cfdece4b-8f92-42ef-a9ff-ccc48dc92125@212.233.97.7:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rozetked.me&pbk=KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc&fp=safari#FREE_SC4RUSS
 vless://cfdece4b-8f92-42ef-a9ff-ccc48dc92125@212.233.97.7:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rozetked.me&pbk=KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc&fp=edge#FREE_SC4RUSS
 vless://7c0d912b-586e-44c9-8f94-f717ce61baf3@31.57.172.21:11518?flow=xtls-rprx-vision&security=reality&sni=download-installer.cdn.mozilla.net&fp=firefox&pbk=Lsls8fGM5mZOXmVha-0AlSZWacHoHf63vSIeWPzzxls&sid=6ba85179e30d4fc2#FREE_SC4RUSS
+vless://acafe29e-348d-479a-a9d5-9d711ea48f9a@129.203.128.199:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM&sid=36e01cd1ef834218#FREE_SC4RUSS
